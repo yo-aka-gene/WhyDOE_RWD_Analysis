@@ -208,3 +208,7 @@ __marimo__/
 
 # Data
 *.h5ad
+
+# GeneChache
+*.txt
+*.json
