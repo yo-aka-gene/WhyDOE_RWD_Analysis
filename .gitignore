@@ -210,5 +210,5 @@ __marimo__/
 *.h5ad
 
 # GeneChache
-*.txt
+tools/bioinfo/gene_cache/*
 *.json
