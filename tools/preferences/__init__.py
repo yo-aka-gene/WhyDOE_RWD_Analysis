@@ -8,6 +8,7 @@ from pathlib import Path
 mpl.rcParams.update({
     "pdf.fonttype": 42,
     "ps.fonttype": 42,
+    "path.simplify": True
 })
 
 

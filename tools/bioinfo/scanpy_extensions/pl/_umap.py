@@ -3,6 +3,9 @@ import pandas as pd
 import scanpy as sc
 
 
+sc.set_figure_params(scanpy=False, vector_friendly=True, dpi_save=600)
+
+
 def umap(adata, title: str = None, **kwargs):
     ax = kwargs.get("ax", None)
     create_new_ax = True if ax is None else False
