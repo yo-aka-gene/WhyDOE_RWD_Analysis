@@ -59,6 +59,8 @@ class HillClimbSearch:
     def draw_graph(
         self,
         output_label: str = "output",
+        output_color: str = "lightpink",
+        node_color: str = "lavender",
         **kwargs
     ):
         conversion = lambda k: k if k != "output" else output_label
@@ -66,7 +68,10 @@ class HillClimbSearch:
             (conversion(u), conversion(v)) for u, v in self.result.edges()
         ])
         pos = nx.circular_layout(G)
-        nx.draw(G, pos, **kwargs)
+        node_color = [
+            output_color if k == output_label else node_color for k in pos
+        ]
+        nx.draw(G, pos, node_color=node_color, **kwargs)
 
 
     def draw_grn(
